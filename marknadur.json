@@ -1,22 +1,22 @@
 {
- "updated_at": "2026-12-16T02:51:37+00:00",
- "count": 147,
- "count_fo": 147,
+ "updated_at": "2026-12-16T17:52:13+00:00",
+ "count": 144,
+ "count_fo": 144,
  "count_dk": 0,
  "sources": {
   "bugv.fo": {
    "market": "fo",
-   "count": 136,
+   "count": 133,
    "notes": [
-    "/: HTTP 200, 562186 b",
-    "   -> from_html: 136 annonsur"
+    "/: HTTP 200, 551403 b",
+    "   -> from_html: 133 annonsur"
    ]
   },
   "bustad.fo": {
    "market": "fo",
    "count": 0,
    "notes": [
-    "/: HTTP 200, 489850 b",
+    "/: HTTP 200, 481283 b",
     "/ognir: HTTP 404, 65976 b",
     "/til-solu: HTTP 404, 65976 b",
     "/sok: HTTP 404, 65976 b"
@@ -35,7 +35,7 @@
    "market": "fo",
    "count": 11,
    "notes": [
-    "/: HTTP 200, 68630 b",
+    "/: HTTP 200, 69476 b",
     "   -> from_html: 11 annonsur"
    ]
   },
@@ -43,8 +43,8 @@
    "market": "fo",
    "count": 0,
    "notes": [
-    "/: HTTP 200, 90335 b",
-    "/ognir: HTTP 404, 64250 b"
+    "/: HTTP 200, 89803 b",
+    "/ognir: HTTP 404, 63712 b"
    ]
   }
  },
@@ -64,7 +64,7 @@
    "days_on_market": 0
   },
   {
-   "title": "nýtt 1d Fylg kr . 1.500.000 Bryggjan 9 Vágur Stødd 460 ㎡ Grundøki 460 ㎡",
+   "title": "nýtt 2d Fylg kr . 1.500.000 Bryggjan 9 Vágur Stødd 460 ㎡ Grundøki 460 ㎡",
    "place": "—",
    "type": "—",
    "price": 1500000.0,
@@ -134,7 +134,7 @@
    "days_on_market": 1
   },
   {
-   "title": "nýtt 4d Fylg kr . 500.000 Sevmýri 44 Tvøroyri Stødd 288 ㎡ Grundøki 2235 ㎡ Kømur 3 Ár 1980",
+   "title": "boð 5d Fylg kr . 500.000 Boð : 550.000 Sevmýri 44 Tvøroyri Stødd 288 ㎡ Grundøki 2235 ㎡ Køm",
    "place": "—",
    "type": "—",
    "price": 500000.0,
@@ -148,7 +148,7 @@
    "days_on_market": 4
   },
   {
-   "title": "opið hús 5d Fylg kr . 1.695.000 Neystavegur 21 Streymnes Stødd 168 ㎡ Grundøki 1270 ㎡ Kømur",
+   "title": "nýtt 5d Fylg kr . 1.695.000 Neystavegur 21 Streymnes Stødd 168 ㎡ Grundøki 1270 ㎡ Kømur 3 Á",
    "place": "—",
    "type": "—",
    "price": 1695000.0,
@@ -162,7 +162,7 @@
    "days_on_market": 4
   },
   {
-   "title": "opið hús 5d Fylg kr . 995.000 Svínáavegur 17 Svínáir Stødd 134 ㎡ Grundøki 710 ㎡ Kømur 3 Ár",
+   "title": "nýtt 5d Fylg kr . 995.000 Svínáavegur 17 Svínáir Stødd 134 ㎡ Grundøki 710 ㎡ Kømur 3 Ár 190",
    "place": "—",
    "type": "—",
    "price": 995000.0,
@@ -176,7 +176,7 @@
    "days_on_market": 4
   },
   {
-   "title": "nýtt 6d Fylg kr . 1.300.000 Bíarvegur 87 Hvalba Stødd 175 ㎡ Grundøki 256 ㎡ Kømur 5 Ár 1970",
+   "title": "boð 6d Fylg kr . 1.300.000 Boð : 1.000.000 Bíarvegur 87 Hvalba Stødd 175 ㎡ Grundøki 256 ㎡",
    "place": "—",
    "type": "—",
    "price": 1300000.0,
@@ -190,7 +190,7 @@
    "days_on_market": 6
   },
   {
-   "title": "boð 6d Fylg kr . 20.000 Boð : 7.000 Matr.nr. 177c hvalba Hvalba Grundøki 240 ㎡",
+   "title": "boð 6d Fylg kr . 20.000 Boð : 17.000 Matr.nr. 177c hvalba Hvalba Grundøki 240 ㎡",
    "place": "—",
    "type": "—",
    "price": 20000.0,
@@ -218,7 +218,7 @@
    "days_on_market": 6
   },
   {
-   "title": "nýtt 6d Fylg kr . 5.800.000 Jónas broncks gøta 16 Tórshavn Stødd 244 ㎡ Grundøki 201 ㎡ Ár 1",
+   "title": "nýtt 7d Fylg kr . 5.800.000 Jónas broncks gøta 16 Tórshavn Stødd 244 ㎡ Grundøki 201 ㎡ Ár 1",
    "place": "—",
    "type": "—",
    "price": 5800000.0,
@@ -260,7 +260,7 @@
    "days_on_market": 7
   },
   {
-   "title": "nýtt 7d Fylg kr . 170.000 Geilin 23 Vágur Grundøki 1053 ㎡",
+   "title": "nýtt 8d Fylg kr . 170.000 Geilin 23 Vágur Grundøki 1053 ㎡",
    "place": "—",
    "type": "—",
    "price": 170000.0,
@@ -288,7 +288,7 @@
    "days_on_market": 8
   },
   {
-   "title": "nýtt 8d Fylg kr . 9.895.000 Niels finsens gøta 32 Tórshavn Stødd 502 ㎡ Grundøki 428 ㎡ Ár 1",
+   "title": "boð 8d Fylg kr . 9.895.000 Boð : 10.000.000 Niels finsens gøta 32 Tórshavn Stødd 502 ㎡ Gru",
    "place": "—",
    "type": "—",
    "price": 9895000.0,
@@ -302,7 +302,7 @@
    "days_on_market": 8
   },
   {
-   "title": "nýtt 8d Fylg kr . 4.900.000 J.c. svabos gøta 35 Tórshavn Stødd 105 ㎡ Grundøki 300 ㎡ Kømur",
+   "title": "nýtt 9d Fylg kr . 4.900.000 J.c. svabos gøta 35 Tórshavn Stødd 105 ㎡ Grundøki 300 ㎡ Kømur",
    "place": "—",
    "type": "—",
    "price": 4900000.0,
@@ -386,7 +386,7 @@
    "days_on_market": 12
   },
   {
-   "title": "boð 13d Fylg kr . 2.400.000 Boð : 2.000.000 Brekkutún 7 Kollafjørður Stødd 310 ㎡ Grundøki",
+   "title": "boð 13d Fylg kr . 2.400.000 Boð : 2.400.000 Brekkutún 7 Kollafjørður Stødd 310 ㎡ Grundøki",
    "place": "—",
    "type": "—",
    "price": 2400000.0,
@@ -428,7 +428,7 @@
    "days_on_market": 16
   },
   {
-   "title": "18d Fylg kr . 1.995.000 Í toft 9 Søldarfjørður Stødd 203 ㎡ Grundøki 583 ㎡ Kømur 6 Ár 1913",
+   "title": "19d Fylg kr . 1.995.000 Í toft 9 Søldarfjørður Stødd 203 ㎡ Grundøki 583 ㎡ Kømur 6 Ár 1913",
    "place": "—",
    "type": "—",
    "price": 1995000.0,
@@ -442,7 +442,7 @@
    "days_on_market": 19
   },
   {
-   "title": "boð 19d Fylg kr . 3.475.000 Boð : 3.350.000 Ovara gerðisbrekka 11 Sørvágur Stødd 307 ㎡ Gru",
+   "title": "boð 19d Fylg kr . 3.475.000 Boð : 3.475.000 Ovara gerðisbrekka 11 Sørvágur Stødd 307 ㎡ Gru",
    "place": "—",
    "type": "—",
    "price": 3475000.0,
@@ -498,7 +498,7 @@
    "days_on_market": 21
   },
   {
-   "title": "boð 22d Fylg kr . 3.995.000 Boð : 3.800.000 Í svanga 39 Tórshavn Stødd 105 ㎡ Grundøki 375",
+   "title": "boð 23d Fylg kr . 3.995.000 Boð : 3.900.000 Í svanga 39 Tórshavn Stødd 105 ㎡ Grundøki 375",
    "place": "—",
    "type": "—",
    "price": 3995000.0,
@@ -512,7 +512,7 @@
    "days_on_market": 22
   },
   {
-   "title": "boð 23d Fylg kr . 4.200.000 Boð : 3.850.000 Karlamagnusarbreyt 29 2.3 Hoyvík Stødd 91 ㎡ Kø",
+   "title": "boð 23d Fylg kr . 4.200.000 Boð : 3.900.000 Karlamagnusarbreyt 29 2.3 Hoyvík Stødd 91 ㎡ Kø",
    "place": "—",
    "type": "—",
    "price": 4200000.0,
@@ -526,7 +526,7 @@
    "days_on_market": 23
   },
   {
-   "title": "boð 23d Fylg kr . 6.500.000 Boð : 6.500.000 Traðavegur 9 Tórshavn Stødd 220 ㎡ Grundøki 400",
+   "title": "boð 23d Fylg kr . 6.500.000 Boð : 6.600.000 Traðavegur 9 Tórshavn Stødd 220 ㎡ Grundøki 400",
    "place": "—",
    "type": "—",
    "price": 6500000.0,
@@ -554,7 +554,7 @@
    "days_on_market": 23
   },
   {
-   "title": "25d Fylg kr . 4.500.000 J.c. svabos gøta 52 Tórshavn Stødd 150 ㎡ Grundøki 250 ㎡ Kømur 5 Ár",
+   "title": "26d Fylg kr . 4.500.000 J.c. svabos gøta 52 Tórshavn Stødd 150 ㎡ Grundøki 250 ㎡ Kømur 5 Ár",
    "place": "—",
    "type": "—",
    "price": 4500000.0,
@@ -582,7 +582,7 @@
    "days_on_market": 26
   },
   {
-   "title": "26d Fylg kr . 1.500.000 Innandalsvegur 61 Fuglafjørður Grundøki 712 ㎡ Ár 2024",
+   "title": "27d Fylg kr . 1.500.000 Innandalsvegur 61 Fuglafjørður Grundøki 712 ㎡ Ár 2024",
    "place": "—",
    "type": "—",
    "price": 1500000.0,
@@ -610,7 +610,7 @@
    "days_on_market": 28
   },
   {
-   "title": "29d Fylg kr . 6.100.000 Onnugøta 16 Hoyvík Stødd 250 ㎡ Grundøki 523 ㎡ Ár 1986",
+   "title": "30d Fylg kr . 6.100.000 Onnugøta 16 Hoyvík Stødd 250 ㎡ Grundøki 523 ㎡ Ár 1986",
    "place": "—",
    "type": "—",
    "price": 6100000.0,
@@ -624,7 +624,7 @@
    "days_on_market": 29
   },
   {
-   "title": "32d Fylg kr . 3.795.000 Bryggjan, íbúð b1.1 Runavík Stødd 77 ㎡ Kømur 3 Ár 2027",
+   "title": "33d Fylg kr . 3.795.000 Bryggjan, íbúð b1.1 Runavík Stødd 77 ㎡ Kømur 3 Ár 2027",
    "place": "—",
    "type": "—",
    "price": 3795000.0,
@@ -666,7 +666,7 @@
    "days_on_market": 33
   },
   {
-   "title": "33d Fylg kr . 4.495.000 Landavegur 94a 3.13 Tórshavn Stødd 66 ㎡ Kømur 2 Ár 2021",
+   "title": "34d Fylg kr . 4.495.000 Landavegur 94a 3.13 Tórshavn Stødd 66 ㎡ Kømur 2 Ár 2021",
    "place": "—",
    "type": "—",
    "price": 4495000.0,
@@ -722,7 +722,7 @@
    "days_on_market": 42
   },
   {
-   "title": "boð 42d Fylg kr . 2.295.000 Boð : 1.800.000 Heygatún 5 Vestmanna Stødd 117 ㎡ Grundøki 111",
+   "title": "42d Fylg kr . 2.295.000 Boð : 1.800.000 Heygatún 5 Vestmanna Stødd 117 ㎡ Grundøki 111 ㎡ Kø",
    "place": "—",
    "type": "—",
    "price": 2295000.0,
@@ -806,7 +806,7 @@
    "days_on_market": 51
   },
   {
-   "title": "53d Fylg kr . 3.995.000 Argjaboðagøta 24 Argir Stødd 220 ㎡ Grundøki 237 ㎡ Kømur 3 Ár 1968",
+   "title": "54d Fylg kr . 3.995.000 Argjaboðagøta 24 Argir Stødd 220 ㎡ Grundøki 237 ㎡ Kømur 3 Ár 1968",
    "place": "—",
    "type": "—",
    "price": 3995000.0,
@@ -894,7 +894,7 @@
    "days_on_market": 62
   },
   {
-   "title": "63d Fylg kr . 600.000 Streymnesvegur Streymnes Grundøki 10520 ㎡",
+   "title": "64d Fylg kr . 600.000 Streymnesvegur Streymnes Grundøki 10520 ㎡",
    "place": "—",
    "type": "—",
    "price": 600000.0,
@@ -908,7 +908,7 @@
    "days_on_market": 63
   },
   {
-   "title": "63d Fylg kr . 8.000.000 Mannbrekka Hoyvík Stødd 339 ㎡ Grundøki 1012 ㎡ Kømur 9 Ár 1975",
+   "title": "64d Fylg kr . 8.000.000 Mannbrekka Hoyvík Stødd 339 ㎡ Grundøki 1012 ㎡ Kømur 9 Ár 1975",
    "place": "—",
    "type": "—",
    "price": 8000000.0,
@@ -994,21 +994,7 @@
    "days_on_market": 68
   },
   {
-   "title": "boð 69d Fylg kr . 3.595.000 Boð : 3.300.000 Leitisvegur 70d Saltangará Stødd 89 ㎡ Kømur 2",
-   "place": "—",
-   "type": "—",
-   "price": 3595000.0,
-   "area": null,
-   "rooms": null,
-   "url": "https://www.meklarin.fo/ogn/leitisvegur-70d-saltangara/",
-   "source": "bugv.fo",
-   "market": "fo",
-   "id": "6ea91f6f420997aa",
-   "first_seen": "2026-10-08",
-   "days_on_market": 69
-  },
-  {
-   "title": "69d Fylg kr . 4.695.000 Við myllutjørn 22 Hoyvík Stødd 110 ㎡ Grundøki 213 ㎡ Kømur 4 Ár 201",
+   "title": "70d Fylg kr . 4.695.000 Við myllutjørn 22 Hoyvík Stødd 110 ㎡ Grundøki 213 ㎡ Kømur 4 Ár 201",
    "place": "—",
    "type": "—",
    "price": 4695000.0,
@@ -1140,7 +1126,7 @@
    "days_on_market": 73
   },
   {
-   "title": "95d Fylg kr . 4.300.000 Brekkugerði 20 Hósvík Stødd 211 ㎡ Grundøki 466 ㎡ Kømur 5 Ár 2010",
+   "title": "96d Fylg kr . 4.300.000 Brekkugerði 20 Hósvík Stødd 211 ㎡ Grundøki 466 ㎡ Kømur 5 Ár 2010",
    "place": "—",
    "type": "—",
    "price": 4300000.0,
@@ -1156,7 +1142,7 @@
    "price_change_pct": -14.0
   },
   {
-   "title": "103d Fylg kr . 2.600.000 Torvheyggjur 18 Froðba Stødd 196 ㎡ Grundøki 2100 ㎡ Kømur 5 Ár 193",
+   "title": "104d Fylg kr . 2.600.000 Torvheyggjur 18 Froðba Stødd 196 ㎡ Grundøki 2100 ㎡ Kømur 5 Ár 193",
    "place": "—",
    "type": "—",
    "price": 2600000.0,
@@ -1170,7 +1156,7 @@
    "days_on_market": 73
   },
   {
-   "title": "118d Fylg kr . 750.000 Heygavegur 41 Porkeri Stødd 110 ㎡ Grundøki 198 ㎡ Kømur 3",
+   "title": "119d Fylg kr . 750.000 Heygavegur 41 Porkeri Stødd 110 ㎡ Grundøki 198 ㎡ Kømur 3",
    "place": "—",
    "type": "—",
    "price": 750000.0,
@@ -1226,7 +1212,7 @@
    "days_on_market": 73
   },
   {
-   "title": "131d Fylg kr . 9.000.000 Skotarók 14 Tórshavn Stødd 338 ㎡ Grundøki 475 ㎡ Kømur 3 Ár 1996",
+   "title": "132d Fylg kr . 9.000.000 Skotarók 14 Tórshavn Stødd 338 ㎡ Grundøki 475 ㎡ Kømur 3 Ár 1996",
    "place": "—",
    "type": "—",
    "price": 9000000.0,
@@ -1240,7 +1226,7 @@
    "days_on_market": 73
   },
   {
-   "title": "142d Fylg kr . 2.475.000 Hvammavegur 20 Trongisvágur Stødd 200 ㎡ Grundøki 1733 ㎡ Kømur 4",
+   "title": "143d Fylg kr . 2.475.000 Hvammavegur 20 Trongisvágur Stødd 200 ㎡ Grundøki 1733 ㎡ Kømur 4",
    "place": "—",
    "type": "—",
    "price": 2475000.0,
@@ -1494,20 +1480,6 @@
    "days_on_market": 73
   },
   {
-   "title": "> 150d Fylg kr . 2.900.000 Undir gráasteini 7b Tórshavn Grundøki 499 ㎡",
-   "place": "—",
-   "type": "—",
-   "price": 2900000.0,
-   "area": null,
-   "rooms": null,
-   "url": "https://www.meklarin.fo/ogn/undir-graasteini-7b/",
-   "source": "bugv.fo",
-   "market": "fo",
-   "id": "4abee62cb553b504",
-   "first_seen": "2026-10-04",
-   "days_on_market": 73
-  },
-  {
    "title": "> 150d Fylg kr . 1.000.000 Matr.nr. 62a froðba Froðba Stødd 24048 ㎡",
    "place": "—",
    "type": "—",
@@ -1550,20 +1522,6 @@
    "days_on_market": 73
   },
   {
-   "title": "> 150d Fylg kr . 328.185 Hornavegur 18 Oyri Grundøki 663 ㎡",
-   "place": "—",
-   "type": "—",
-   "price": 328185.0,
-   "area": null,
-   "rooms": null,
-   "url": "https://skyn.fo/default.aspx?id=212&ProductID=PROD1879",
-   "source": "bugv.fo",
-   "market": "fo",
-   "id": "d06c5b5ca74bda20",
-   "first_seen": "2026-10-04",
-   "days_on_market": 73
-  },
-  {
    "title": "> 150d Fylg kr . 104.700 Lyngvegur 4 Norðskáli Grundøki 698 ㎡",
    "place": "—",
    "type": "—",
@@ -1574,6 +1532,20 @@
    "source": "bugv.fo",
    "market": "fo",
    "id": "43f62799c419f2b3",
+   "first_seen": "2026-10-04",
+   "days_on_market": 73
+  },
+  {
+   "title": "> 150d Fylg kr . 328.185 Hornavegur 18 Oyri Grundøki 663 ㎡",
+   "place": "—",
+   "type": "—",
+   "price": 328185.0,
+   "area": null,
+   "rooms": null,
+   "url": "https://skyn.fo/default.aspx?id=212&ProductID=PROD1879",
+   "source": "bugv.fo",
+   "market": "fo",
+   "id": "d06c5b5ca74bda20",
    "first_seen": "2026-10-04",
    "days_on_market": 73
   },
@@ -1918,20 +1890,6 @@
    "days_on_market": 73
   },
   {
-   "title": "> 150d Fylg kr . 1.750.000 Økir til íbúðarbygging á skála til sølu Skála",
-   "place": "—",
-   "type": "—",
-   "price": 1750000.0,
-   "area": null,
-   "rooms": null,
-   "url": "https://ogn.fo/properties/property/479",
-   "source": "bugv.fo",
-   "market": "fo",
-   "id": "abcf36789989f3fb",
-   "first_seen": "2026-10-04",
-   "days_on_market": 73
-  },
-  {
    "title": "> 150d Fylg kr . 590.000 Trøð - matr.nr. 811 Froðba Grundøki 5439 ㎡",
    "place": "—",
    "type": "—",
@@ -1974,6 +1932,48 @@
    "days_on_market": 73
   },
   {
+   "title": "Nýtt boð Sevmýri 44 Tvøroyri 288 m² 2235 m² 3 2 1980 Prísuppskot: 500.000 kr. Seinasta boð",
+   "place": "—",
+   "type": "—",
+   "price": 500000.0,
+   "area": 288.0,
+   "rooms": null,
+   "url": "https://skyn.fo/default.aspx?id=212&ProductID=PROD2062",
+   "source": "skyn.fo",
+   "market": "fo",
+   "id": "9f73f9258156abae",
+   "first_seen": "2026-12-12",
+   "days_on_market": 4
+  },
+  {
+   "title": "Nýtt boð Opið hús við tilmelding mikudagin 16. desembur Bíarvegur 87 Hvalba 175 m² 256 m²",
+   "place": "—",
+   "type": "—",
+   "price": 1300000.0,
+   "area": 175.0,
+   "rooms": null,
+   "url": "https://skyn.fo/default.aspx?id=212&ProductID=PROD2061",
+   "source": "skyn.fo",
+   "market": "fo",
+   "id": "0e4022d57d4f3b72",
+   "first_seen": "2026-12-12",
+   "days_on_market": 4
+  },
+  {
+   "title": "Nýtt boð Niels Finsens gøta 32 Tórshavn 502 m² 428 m² 0 4 1930 Prísuppskot: 9.895.000 kr.",
+   "place": "—",
+   "type": "—",
+   "price": 9895000.0,
+   "area": 502.0,
+   "rooms": null,
+   "url": "https://skyn.fo/default.aspx?id=212&ProductID=PROD2056",
+   "source": "skyn.fo",
+   "market": "fo",
+   "id": "1231fefa2ba5d8a4",
+   "first_seen": "2026-12-08",
+   "days_on_market": 8
+  },
+  {
    "title": "Nýtt boð Karlamagnusarbreyt 6B, 2.1 Hoyvík 96 m² 0 m² 3 1 2022 Prísuppskot: 4.400.000 kr.",
    "place": "—",
    "type": "—",
@@ -2002,20 +2002,6 @@
    "days_on_market": 1
   },
   {
-   "title": "Nýggj ogn Opið hús við tilmelding mikudagin 16. desember Sevmýri 44 Tvøroyri 288 m² 2235 m",
-   "place": "—",
-   "type": "—",
-   "price": 500000.0,
-   "area": 288.0,
-   "rooms": null,
-   "url": "https://skyn.fo/default.aspx?id=212&ProductID=PROD2062",
-   "source": "skyn.fo",
-   "market": "fo",
-   "id": "9f73f9258156abae",
-   "first_seen": "2026-12-12",
-   "days_on_market": 4
-  },
-  {
    "title": "Seld Líðarvegur 8 Rituvík 229 m² 605 m² 5 2 2003 Prísuppskot: 3.695.000 kr.",
    "place": "—",
    "type": "—",
@@ -2030,20 +2016,6 @@
    "days_on_market": 19
   },
   {
-   "title": "Nýggj ogn Opið hús við tilmelding mikudagin 16. desembur Bíarvegur 87 Hvalba 175 m² 256 m²",
-   "place": "—",
-   "type": "—",
-   "price": 1300000.0,
-   "area": 175.0,
-   "rooms": null,
-   "url": "https://skyn.fo/default.aspx?id=212&ProductID=PROD2061",
-   "source": "skyn.fo",
-   "market": "fo",
-   "id": "0e4022d57d4f3b72",
-   "first_seen": "2026-12-12",
-   "days_on_market": 4
-  },
-  {
    "title": "Nýggj ogn Geilin 23 Vágur 0 m² 1053 m² 0 0 0 Prísuppskot: 170.000 kr.",
    "place": "—",
    "type": "—",
@@ -2054,20 +2026,6 @@
    "source": "skyn.fo",
    "market": "fo",
    "id": "afec20cf25a21bf3",
-   "first_seen": "2026-12-08",
-   "days_on_market": 8
-  },
-  {
-   "title": "Nýggj ogn Niels Finsens gøta 32 Tórshavn 502 m² 428 m² 0 4 1930 Prísuppskot: 9.895.000 kr.",
-   "place": "—",
-   "type": "—",
-   "price": 9895000.0,
-   "area": 502.0,
-   "rooms": null,
-   "url": "https://skyn.fo/default.aspx?id=212&ProductID=PROD2056",
-   "source": "skyn.fo",
-   "market": "fo",
-   "id": "1231fefa2ba5d8a4",
    "first_seen": "2026-12-08",
    "days_on_market": 8
   },
